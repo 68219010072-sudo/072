@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>โปรไฟล์นักเรียน – วินเทจโกธิค</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #1a1410;       /* พื้นหลังเข้มดำอมแดง */
+      --paper: #2a211c;    /* สีน้ำตาลเข้ม */
+      --ink: #d9cbb3;      /* หมึกสีงาช้าง */
+      --accent: #7a3e2d;   /* แดงก่ำ ๆ โกธิค */
+      --edge: #3e2e25;     /* ขอบเข้ม */
+    }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+
+    body{
+      margin:0;
+      background: radial-gradient(1200px 800px at 50% 40%, #241b16 0%, var(--bg) 70%, #0d0a08 100%);
+      color: var(--ink);
+      font-family: 'Cinzel Decorative', serif;
+      letter-spacing: 0.4px;
+    }
+
+    .wrap{
+      min-height: 100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding: 40px 16px;
+    }
+
+    .card{
+      width: 100%;
+      max-width: 520px;
+      background: var(--paper);
+      border: 1px solid var(--edge);
+      border-radius: 12px;
+      padding: 28px 28px 32px;
+      position: relative;
+      box-shadow:
+        0 4px 0 rgba(0,0,0,.4),
+        0 15px 25px rgba(0,0,0,.8),
+        inset 0 0 0 1px rgba(255,255,255,.08);
+    }
+    .card:before{
+      content: "";
+      position:absolute; inset:0;
+      background: repeating-linear-gradient(
+        -8deg,
+        transparent 0 12px,
+        rgba(122,62,45,.07) 12px 13px
+      );
+      border-radius: 12px;
+      pointer-events:none;
+    }
+
+    .title{
+      font-family: 'UnifrakturCook', cursive;
+      font-size: 28px;
+      text-align:center;
+      margin: 0 0 18px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .avatar-box{
+      display:flex;
+      justify-content:center;
+      margin: 6px 0 16px;
+    }
+    .avatar{
+      width: 300px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 50%; /* วงกลมโกธิค */
+      border: 3px solid var(--accent);
+      box-shadow: 0 0 25px rgba(122,62,45,.7);
+      filter: grayscale(30%) contrast(120%) sepia(20%);
+      background: #1c1613;
+    }
+
+    .name{
+      text-align:center;
+      font-size: 26px;
+      margin: 14px 0 6px;
+      font-weight: 700;
+      color: var(--ink);
+      font-family: 'Cinzel Decorative', serif;
+    }
+
+    .student-id{
+      text-align:center;
+      font-size: 18px;
+      margin: 0;
+      color: #bca890;
+      letter-spacing: 0.8px;
+    }
+
+    .ornament{
+      width: 100%;
+      display:flex; gap: 12px; align-items:center; justify-content:center;
+      margin: 8px 0 12px;
+      opacity: .8;
+    }
+    .ornament:before, .ornament:after{
+      content:""; flex:1; height:1px; background: linear-gradient(90deg, transparent, var(--accent), transparent);
+    }
+    .dot{ width:8px; height:8px; border-radius:50%; background: var(--accent); box-shadow:0 0 6px var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <main class="card" role="main" aria-label="โปรไฟล์นักเรียนสไตล์วินเทจโกธิค">
+      <h1 class="title">Student Profile</h1>
+
+      <div class="avatar-box">
+        <img class="avatar" src="68219010072.jpg" alt="รูปนักเรียน" width="300" height="300" />
+      </div>
+
+      <div class="ornament" aria-hidden="true"><span class="dot"></span></div>
+
+      <div class="name" id="student-name">น.ส หนึ่งฤทัย นัคโร</div>
+      <p class="student-id" id="student-id">รหัสนักศึกษา: 68219010072</p>
+	<div class="container">
+
+    <h2>1.2 ประวัติส่วนตัว</h2>
+    <ul>
+        <li><strong>ชื่อ-นามสกุล:</strong> [หนึ่งฤทัย] [นัคโร]</li>
+        <li><strong>วันเกิด:</strong> [13/10/2552]</li>
+        <li><strong>อีเมล:</strong> [68219010072@tatc.ac.th]</li>
+        <li><strong>เบอร์โทรศัพท์:</strong> [095-123-2358]</li>
+	<img class="avatar" src="Husky.jpg" alt="รูปหมา" width="300" height="300" />
+	<div class="name" id="student-name">น้องหมากำลังวิ่งเล่นในทุ่งดอกไม้</div>
+    </ul>
+	
+    <h2>1.3 ผลการเรียน</h2>
+    <p>ตารางแสดงผลการเรียนระดับชั้น [ระบุระดับชั้น เช่น มัธยมศึกษาตอนปลาย / ปริญญาตรี]</p>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>ภาคเรียน1/ปีการศึกษา2</th>
+                <th>จำนวนวิชาที่เรียน 10</th>
+                <th>เกรดเฉลี่ยประจำเทอม 3.21 (GPA)</th>
+            </tr>
+        </thead>
+        <tbody>
+    </main>
+  </div>
+	
+</body>
+</html>
